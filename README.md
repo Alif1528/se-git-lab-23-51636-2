@@ -3,7 +3,8 @@
 **Student:** Alif Al Rafi  
 **Student ID:** 23-51636-2  
 **Group No.:** To be filled in  
-**Section:** M, AIES
+**Subject:** Software Engineering (SE)  
+**Section:** K
 
 ## Project Overview
 The Library Management System is intended to help librarians maintain a book catalog and manage borrowing and return records.
