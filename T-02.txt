@@ -1,0 +1,11 @@
+Serial: T-02
+
+User Story
+As a librarian,
+I want every loan to be recorded with the borrower and due date,
+So that I know who has each library item and when it should be returned.
+
+Acceptance Criteria
+1. A loan record stores the borrower, book, issue date, and due date.
+2. After a successful issue, the book status changes to Borrowed.
+3. When the book is returned, its status changes to Available and the loan record is closed.
