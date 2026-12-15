@@ -1,0 +1,11 @@
+Serial: T-01
+
+User Story
+As a librarian,
+I want to add new books and other resources to the catalog,
+So that the library collection can be maintained and members can find newly added items.
+
+Acceptance Criteria
+1. The librarian can enter the book title, author, ISBN, category, and number of copies.
+2. The system saves the book record successfully.
+3. The newly added book is searchable immediately after it is saved.
