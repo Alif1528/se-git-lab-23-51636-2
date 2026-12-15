@@ -3,7 +3,6 @@
 **Student:** Alif Al Rafi  
 **Student ID:** 23-51636-2  
 **Group No:** 8
-**Group No.:** To be filled in  
 **Subject:** Software Engineering (SE)  
 **Section:** K
 
